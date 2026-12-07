@@ -1,0 +1,14 @@
+import numpy as np
+import pandas as pd
+data=np.array([[1,2,3],[4,5,6],[7,8,9]])
+df=pd.DataFrame(data,columns=['A','B','C'])
+print(df)
+RESULT={
+    "ID":[1,2,3,4,5,6,7,8,9,10],
+    "Name":["Alice","Bob","Charlie","David","Eva","Frank","Grace","Hannah","Ian","Jack"],
+    "Age":[25,30,35,40,45,50,55,60,65,70],
+    "MARKS":[85,90,95,80,75,70,65,60,55,50],
+    "GRADE":["A","A","A","B","B","C","C","D","D","F"]
+}
+df=pd.DataFrame(RESULT)
+print(df)

@@ -10,5 +10,6 @@ RESULT={
     "MARKS":[85,90,95,80,75,70,65,60,55,50],
     "GRADE":["A","A","A","B","B","C","C","D","D","F"]
 }
+
 df=pd.DataFrame(RESULT)
 print(df)

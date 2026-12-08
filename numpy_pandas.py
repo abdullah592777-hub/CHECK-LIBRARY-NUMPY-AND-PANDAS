@@ -10,6 +10,12 @@ RESULT={
     "MARKS":[85,90,95,80,75,70,65,60,55,50],
     "GRADE":["A","A","A","B","B","C","C","D","D","F"]
 }
-
 df=pd.DataFrame(RESULT)
 print(df)
+company=pd.DataFrame({"name":["ali","umar","sana","anas"],
+                     "rank":["manager","CEO","supervisor","shif head"],
+                     "salary":[125000,1000000,70000,60000]})
+company["city"]=["Lahore","Lahore","Lahore","Lahore"]
+print(company)
+company["experience"]=["6 year","5 year","2 year","1 year"]
+print(company)

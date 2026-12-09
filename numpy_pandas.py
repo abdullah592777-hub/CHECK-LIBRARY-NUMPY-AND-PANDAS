@@ -19,3 +19,6 @@ company["city"]=["Lahore","Lahore","Lahore","Lahore"]
 print(company)
 company["experience"]=["6 year","5 year","2 year","1 year"]
 print(company)
+values=np.array([1,2,3,4,5])
+mean=np.mean(values)
+print("the mean of values array is :",mean)

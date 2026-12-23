@@ -3,7 +3,6 @@ number1=5
 number2=12.5
 name="abid"
 student=True
-
 # print(type(student))
 # name=input()
 # f_name=input()
@@ -15,8 +14,13 @@ student=True
 # print(bool(number)+1)
 # n1=int(input("1 number "))
 # n2=int(input("2 number "))
-n1=input("1 number ")
-n2=input("2 number ")
-sum=n1+n2
-print(sum)
+# n1=input("1 number ")
+# n2=input("2 number ")
+# sum=n1+n2
+# print(sum)
+print(name.upper())
+print(name.find("a"))
+print(name.replace("a","mr.a"))
+print(name)
+print("x " in name)
 

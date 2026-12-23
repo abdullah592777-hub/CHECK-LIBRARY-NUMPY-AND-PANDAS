@@ -38,3 +38,5 @@ bc=np.array(["ab","bc"],dtype=np.str_)
 print(bc)
 bd=np.array(["ab","bc"],dtype=np.bool)
 print(bd)
+hy=np.array(["apple","banana","graps"],dtype='U3') #add limit character in words of arrays
+print(hy)

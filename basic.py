@@ -23,4 +23,13 @@ print(name.find("a"))
 print(name.replace("a","mr.a"))
 print(name)
 print("x " in name)
+# arithmatic operator
+a=5
+b=7
+print(a*b)
+print(a/b)
+print(a//b)
+print(a-b)
+print(a+b)
+print(a%b)
 
